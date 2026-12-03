@@ -10,11 +10,11 @@
 <main>
   <nav><a href="index.html">Snip AI</a><a href="terms.html">Terms of Use</a></nav>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective November 19, 2026</p>
+  <p class="meta">Effective December 2, 2026</p>
 
   <p>Snip AI ("Snip AI", "we", "us") is an iPhone app that records or imports your talking videos and cuts out the pauses, filler words and retakes. It is operated by JOH LLC. This policy explains what information the app collects, why, who we share it with, how long we keep it, and the choices you have.</p>
 
-  <p><strong>The short version:</strong> to cut a video, the app sends its audio to a transcription service and the transcript to an AI model. If you use cloud or team features, your videos are stored in our cloud. We do not sell your information, we do not show ads, and we do not track you across other companies' apps or websites.</p>
+  <p><strong>The short version:</strong> to transcribe and edit a video, the audio from your recording and the resulting transcript are sent to our servers and to third-party AI service providers that process them on our behalf to turn speech into text and to decide what to cut. We have turned off training on your content wherever a provider gives us that choice. If you use cloud or team features, your videos are stored in our cloud. We do not sell your information, we do not show ads, and we do not track you across other companies' apps or websites.</p>
 
   <h2>1. Information we collect</h2>
 
@@ -23,8 +23,8 @@
 
   <h3>Your videos, audio and transcripts</h3>
   <ul>
-    <li><strong>Audio.</strong> When you finish a recording or import a video to cut, the app uploads its audio track so it can be transcribed. Transcription is done by our providers (see section 3). If the cloud services are unavailable, newer iPhones can transcribe on the device instead.</li>
-    <li><strong>Transcripts and cut decisions.</strong> The transcript, with word timings, is sent to an AI model that decides what to cut. We store the transcript and the resulting cut with the job so it can be retried and reviewed.</li>
+    <li><strong>Audio.</strong> When you finish a recording or import a video to cut, the app uploads its audio track to our servers so it can be transcribed. The audio is sent to third-party speech-to-text providers that turn it into text on our behalf (see section 3). If the cloud services are unavailable, newer iPhones can transcribe on the device instead.</li>
+    <li><strong>Transcripts and cut decisions.</strong> The transcript, with word timings, is sent to a third-party AI service provider whose AI model decides, on our behalf, what to cut. We store the transcript and the resulting cut with the job so it can be retried and reviewed.</li>
     <li><strong>Videos.</strong> Your videos are stored on your iPhone. If you use cloud storage, sharing or team features (for example, handing a project to an editor), your takes, the project file, its cover image and the finished video are uploaded to our cloud storage so that you and the people on your team can open them. Projects on your iPhone are excluded from iCloud and computer backups.</li>
     <li><strong>Photos, videos and voice-overs you add</strong> to a project, such as overlays, are handled like the rest of the project: on your iPhone, and in our cloud only when the project is stored in the cloud.</li>
   </ul>
@@ -71,14 +71,14 @@
     <tr><th>Provider</th><th>What it does</th><th>What it receives</th></tr>
     <tr><td>Supabase</td><td>Accounts, database, server functions, temporary audio storage</td><td>Account information, audio (temporarily), transcripts, cut records, plan status</td></tr>
     <tr><td>Cloudflare (R2)</td><td>Cloud storage for projects, when you use cloud or team features</td><td>Videos, project files, covers, finished videos</td></tr>
-    <tr><td>ElevenLabs, AssemblyAI</td><td>Speech-to-text (AssemblyAI is used when ElevenLabs is unavailable)</td><td>Audio</td></tr>
-    <tr><td>Anthropic</td><td>The AI model that decides what to cut</td><td>Transcripts with word timings; shared corrections if you opt in</td></tr>
+    <tr><td>Third-party speech-to-text providers</td><td>Speech-to-text (a backup provider is used when the main one is unavailable)</td><td>Audio</td></tr>
+    <tr><td>Third-party AI service provider</td><td>The AI model that decides what to cut</td><td>Transcripts with word timings; shared corrections if you opt in</td></tr>
     <tr><td>Stripe</td><td>Payments and subscriptions</td><td>Payment details (collected directly by Stripe), email, plan</td></tr>
     <tr><td>Apple, Google</td><td>Sign-in; Apple Push Notification service for notifications</td><td>Sign-in tokens; push token and notification content</td></tr>
     <tr><td>Sentry</td><td>Crash and performance reports</td><td>Diagnostics, user ID</td></tr>
     <tr><td>PostHog</td><td>Product analytics</td><td>Usage events, user ID</td></tr>
   </table>
-  <p>We have turned off model-training on our data where the provider offers the choice, and our AI provider does not train on data sent through its API. Providers may keep data for a short period under their own policies for security and abuse monitoring.</p>
+  <p>We have turned off training on your content wherever a provider gives us that choice, and our AI service provider does not train on data sent through its API. Providers may keep data for a short period under their own policies for security and abuse monitoring.</p>
   <p><strong>Your team.</strong> If you join or create a team, the other members can see the projects shared with the team, notes, and your display name, according to their role.</p>
   <p><strong>Legal reasons.</strong> We may disclose information if required by law, to protect the rights, safety or property of our users or others, or as part of a merger, acquisition or sale of assets, in which case this policy continues to apply to your information.</p>
 
