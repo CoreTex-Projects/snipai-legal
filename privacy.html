@@ -10,30 +10,31 @@
 <main>
   <nav><a href="index.html">Snip AI</a><a href="terms.html">Terms of Use</a></nav>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective December 2, 2026</p>
+  <p class="meta">Effective December 10, 2026</p>
 
   <p>Snip AI ("Snip AI", "we", "us") is an iPhone app that records or imports your talking videos and cuts out the pauses, filler words and retakes. It is operated by JOH LLC. This policy explains what information the app collects, why, who we share it with, how long we keep it, and the choices you have.</p>
 
-  <p><strong>The short version:</strong> to transcribe and edit a video, the audio from your recording and the resulting transcript are sent to our servers and to third-party AI service providers that process them on our behalf to turn speech into text and to decide what to cut. We have turned off training on your content wherever a provider gives us that choice. If you use cloud or team features, your videos are stored in our cloud. We do not sell your information, we do not show ads, and we do not track you across other companies' apps or websites.</p>
+  <p><strong>The short version:</strong> to transcribe and edit a video, the audio from your recording and the resulting transcript are sent to our servers and to third-party AI service providers that process them on our behalf to turn speech into text and to decide what to cut. This happens for every cut on every plan. We have turned off training on your content wherever a provider gives us that choice. On plans with cloud storage, your projects are also backed up to our servers. We do not sell your information, we do not show ads, and we do not track you across other companies' apps or websites.</p>
 
   <h2>1. Information we collect</h2>
 
   <h3>Account information</h3>
-  <p>You sign in with Apple or Google. We receive your email address and, for Google accounts, your name (and the Google SDK may fetch your profile photo to show in the app). If you use Sign in with Apple's "Hide My Email", we receive only the relay address Apple gives us. We assign your account an internal user ID.</p>
+  <p>You sign in with Apple or Google. We receive your email address. If you use Sign in with Apple's "Hide My Email", we receive only the relay address Apple gives us. We assign your account an internal user ID. If you join a team, we store the display name you type for that team.</p>
 
   <h3>Your videos, audio and transcripts</h3>
   <ul>
     <li><strong>Audio.</strong> When you finish a recording or import a video to cut, the app uploads its audio track to our servers so it can be transcribed. The audio is sent to third-party speech-to-text providers that turn it into text on our behalf (see section 3). If the cloud services are unavailable, newer iPhones can transcribe on the device instead.</li>
-    <li><strong>Transcripts and cut decisions.</strong> The transcript, with word timings, is sent to a third-party AI service provider whose AI model decides, on our behalf, what to cut. We store the transcript and the resulting cut with the job so it can be retried and reviewed.</li>
-    <li><strong>Videos.</strong> Your videos are stored on your iPhone. If you use cloud storage, sharing or team features (for example, handing a project to an editor), your takes, the project file, its cover image and the finished video are uploaded to our cloud storage so that you and the people on your team can open them. Projects on your iPhone are excluded from iCloud and computer backups.</li>
+    <li><strong>Transcripts and cut decisions.</strong> The transcript, with word timings, is sent to a third-party AI service provider whose AI model decides, on our behalf, what to cut. We keep the transcript and the result with the job for up to 24 hours so it can be retried. The cut itself is saved in your project.</li>
+    <li><strong>Several cuts at once.</strong> Cutting a batch of videos, or scheduling cuts for later, sends the same information for each video as a single cut does.</li>
+    <li><strong>Videos.</strong> Your videos are stored on your iPhone. On plans without cloud storage they stay there: only the audio and transcript described above leave your iPhone. On plans with cloud storage, your takes, the project file, its cover image and the finished video are uploaded to our servers automatically, so that you and the people on your team can open them and so they are backed up. You can turn this off in Settings ("Upload to cloud"). When your iPhone copies of cloud projects pass a size limit, the app removes the iPhone copy of the ones you have not opened for the longest, and only when our servers hold a complete copy; you can download them again. Projects on your iPhone are excluded from iCloud and computer backups.</li>
     <li><strong>Photos, videos and voice-overs you add</strong> to a project, such as overlays, are handled like the rest of the project: on your iPhone, and in our cloud only when the project is stored in the cloud.</li>
   </ul>
 
   <h3>"Improve cuts with my fixes" (off unless you turn it on)</h3>
-  <p>If you turn this setting on, when you restore something the AI removed or otherwise correct a cut, we receive that correction together with that take's full transcript and how it was cut, never its video or audio. We use these examples to test and improve how Snip AI cuts, which may include sending them to our AI provider to evaluate new versions. You can turn the setting off at any time in Settings; it stops future sharing.</p>
+  <p>If you turn this setting on, when you restore something the AI removed or otherwise correct a cut, we receive that correction together with that take's full transcript and how it was cut, never its video or audio. We use these examples to test and improve how Snip AI cuts, which may include sending them to our AI provider to evaluate new versions. You can turn the setting off at any time in Settings; it stops future sharing. For a project that belongs to a team, the team's admin decides whether the team shares its fixes, and it is off unless the admin turns it on.</p>
 
   <h3>Problem reports</h3>
-  <p>If you send a problem report from the app, we receive the note you write and technical details about the project needed to investigate it.</p>
+  <p>If you send a problem report from the app, we receive the note you write, the category you pick, and the project's cut record (which parts were kept and removed) and cut settings. A report does not include the transcript or the video.</p>
 
   <h3>Purchases</h3>
   <p>Subscriptions are sold through Stripe. Stripe collects your payment details directly; we never see or store your full card number. We receive your plan, its status and billing history so we can give you the features you paid for.</p>
@@ -42,17 +43,20 @@
   <ul>
     <li><strong>Product analytics</strong> (PostHog): which features are used and counts such as how many words a cut removed, linked to your user ID. We do not send transcript text, video or audio to analytics. Our analytics project is set to discard IP addresses.</li>
     <li><strong>Crash and performance reports</strong> (Sentry): what went wrong, device model, iOS version and app version, linked to your user ID. We configure these reports to leave out transcripts, names and media.</li>
-    <li><strong>Push notification token</strong>, if you allow notifications, so we can tell you when a cut or hand-off is ready.</li>
-    <li>An install identifier stored on your iPhone, used to apply usage limits and prevent abuse.</li>
+    <li><strong>Push notification tokens</strong>, if you allow notifications, so we can tell you when a cut or hand-off is ready and update the progress shown on your Lock Screen.</li>
+    <li>An install identifier created on your iPhone and registered with our servers, used to tell your devices apart, apply usage limits and prevent abuse.</li>
+    <li><strong>Server logs</strong>: which request was made, when, whether it succeeded and how long it took, linked to your user ID. They do not contain transcript text, video or audio.</li>
+    <li><strong>Usage counters</strong>: how many edits you have used in the current period and how much audio was transcribed, so plan limits can be applied.</li>
+    <li><strong>Creator codes</strong>: if you enter a creator's code, we record which code your account used and the purchases linked to it, so the creator can be credited.</li>
   </ul>
 
   <h3>What the app reads on your iPhone</h3>
-  <p>With your permission the app uses the camera and microphone to record, and your photo library to import videos and save finished ones. It only accesses the items you choose or create; it does not upload your photo library.</p>
+  <p>With your permission the app uses the camera and microphone to record. To import, you pick videos or files in Apple's picker, and the app receives only the items you pick; it cannot see the rest of your photo library. To save a finished video, the app asks for permission to add to your photo library. It does not read or upload your photo library.</p>
 
   <h3>Face and voice processing (no biometric identifiers)</h3>
   <ul>
     <li><strong>Faces.</strong> The retouch and background (green screen) effects use Apple's on-device Vision framework to find where a face or person is in each camera frame, so the effect is drawn in the right place. This happens only on your iPhone, frame by frame, in memory. We do not send it to our servers, store it, build a face template, or use it to recognize or identify anyone.</li>
-    <li><strong>Voices.</strong> Our transcription providers label which parts of a single recording were spoken by different people ("speaker 1", "speaker 2") so the app can tell your voice from background voices. We do not create or keep voiceprints, and we do not use voices to identify who someone is.</li>
+    <li><strong>Voices.</strong> Our transcription providers label which parts of a single recording were spoken by different people ("speaker 1", "speaker 2") so the app can tell your voice from background voices. Those labels go to the AI model with the transcript, as numbers. We do not create or keep voiceprints, and we do not use voices to identify who someone is.</li>
   </ul>
   <p>Because of this, Snip AI does not capture biometric identifiers as defined by Texas law (Tex. Bus. &amp; Com. Code § 503.001) or similar laws. If that ever changes, we will tell you first and ask for your consent.</p>
 
@@ -69,8 +73,7 @@
   <p>We share information only with service providers that process it on our behalf to run Snip AI:</p>
   <table>
     <tr><th>Provider</th><th>What it does</th><th>What it receives</th></tr>
-    <tr><td>Supabase</td><td>Accounts, database, server functions, temporary audio storage</td><td>Account information, audio (temporarily), transcripts, cut records, plan status</td></tr>
-    <tr><td>Cloudflare (R2)</td><td>Cloud storage for projects, when you use cloud or team features</td><td>Videos, project files, covers, finished videos</td></tr>
+    <tr><td>Our hosting provider</td><td>Runs the servers we operate: accounts, database, temporary audio storage, and cloud storage for projects</td><td>Account information, audio (temporarily), transcripts, cut records, plan status; videos, project files, covers and finished videos on plans with cloud storage</td></tr>
     <tr><td>Third-party speech-to-text providers</td><td>Speech-to-text (a backup provider is used when the main one is unavailable)</td><td>Audio</td></tr>
     <tr><td>Third-party AI service provider</td><td>The AI model that decides what to cut</td><td>Transcripts with word timings; shared corrections if you opt in</td></tr>
     <tr><td>Stripe</td><td>Payments and subscriptions</td><td>Payment details (collected directly by Stripe), email, plan</td></tr>
@@ -79,21 +82,24 @@
     <tr><td>PostHog</td><td>Product analytics</td><td>Usage events, user ID</td></tr>
   </table>
   <p>We have turned off training on your content wherever a provider gives us that choice, and our AI service provider does not train on data sent through its API. Providers may keep data for a short period under their own policies for security and abuse monitoring.</p>
-  <p><strong>Your team.</strong> If you join or create a team, the other members can see the projects shared with the team, notes, and your display name, according to their role.</p>
+  <p><strong>Your team.</strong> If you join or create a team, the other members can see the projects shared with the team, the activity on them, and your display name and role, according to their role. They do not see your email address.</p>
+  <p><strong>Apps you share to.</strong> When you share or export a finished video to another app, such as TikTok, Instagram or Photos, that app receives the video and handles it under its own terms and privacy policy. This happens only when you choose it.</p>
   <p><strong>Legal reasons.</strong> We may disclose information if required by law, to protect the rights, safety or property of our users or others, or as part of a merger, acquisition or sale of assets, in which case this policy continues to apply to your information.</p>
 
   <h2>4. How long we keep information</h2>
   <ul>
     <li><strong>Uploaded audio</strong> is deleted as soon as transcription finishes, and in any case within 24 hours.</li>
-    <li><strong>Transcripts and cut records</strong> are kept for 30 days, then deleted. If you turn on "Improve cuts with my fixes", the corrections and transcripts you share are kept until you delete your account.</li>
-    <li><strong>Cloud projects</strong> are kept while you use them, with these automatic clean-ups: raw takes are removed from the cloud 14 days after a project is approved or exported (unless the team admin chooses to keep them); a deleted project stays in Recently Deleted for 30 days, then is removed; if a paid plan ends, its cloud copies are kept for a limited time with reminders before they are removed. Copies on your iPhone are yours to keep or delete.</li>
+    <li><strong>Transcripts and cut jobs</strong> on our servers are deleted 24 hours after the job was created, or for a cut scheduled for later, 24 hours after its start time. The cut itself stays in your project, on your iPhone and, on plans with cloud storage, in the cloud copy. If you turn on "Improve cuts with my fixes", the corrections and transcripts you share are kept until you delete your account.</li>
+    <li><strong>Problem reports</strong> are kept until you delete your account.</li>
+    <li><strong>Cloud projects</strong> are kept while you use them, with these automatic clean-ups: raw takes are removed from the cloud 14 days after a project's finished video is stored or exported (unless the team admin chooses to keep them); raw takes nobody has opened for 90 days are removed 14 days after a warning; a deleted cloud project stays in Trash for 30 days, then its files are removed, and the remaining record of it is removed 90 days after that; if a paid plan ends, its cloud copies are kept for 30 days, with reminders 14, 7 and 1 days before they are removed. A project that was never in the cloud is deleted from your iPhone as soon as you delete it. Copies on your iPhone are yours to keep or delete.</li>
+    <li><strong>Server logs</strong> are kept for 7 days.</li>
     <li><strong>Account and billing records</strong> are kept while your account exists. We may keep limited billing records longer where the law requires it.</li>
     <li><strong>Diagnostics and analytics</strong> are kept for a limited period under our providers' retention settings.</li>
   </ul>
 
   <h2>5. Deleting your account and your choices</h2>
   <ul>
-    <li><strong>Delete your account</strong> in the app under Settings. This deletes your account, your cloud projects (including team projects you own), your transcripts and shared corrections, cancels any subscription, and revokes Sign in with Apple. Copies may remain in encrypted backups for a short time until they are overwritten.</li>
+    <li><strong>Delete your account</strong> in the app under Settings. This deletes your account, your cloud projects (including the projects of teams you own), your transcripts, problem reports and shared corrections, cancels any subscription, and asks Apple to revoke Sign in with Apple. Projects of a team you do not own stay with that team. Files are removed from our storage shortly after, and Stripe keeps its own payment records as the law requires of it.</li>
     <li><strong>Turn off</strong> "Improve cuts with my fixes", notifications, or camera, microphone and photo access at any time in Settings.</li>
     <li><strong>Ask us</strong> for a copy of your information, to correct it, or to delete it by emailing <a href="mailto:turnerstudies@gmail.com">turnerstudies@gmail.com</a>. We will answer within 45 days.</li>
   </ul>
@@ -111,7 +117,7 @@
   <p><strong>To appeal</strong> a decision we made about your request, reply to our decision with "Appeal" in the subject within a reasonable time. We will answer your appeal in writing within 60 days and explain our reasons. If you are not satisfied, Texas residents may contact the Texas Attorney General at <a href="https://www.texasattorneygeneral.gov/consumer-protection/file-consumer-complaint">texasattorneygeneral.gov</a>.</p>
 
   <h2>6. Security</h2>
-  <p>Data is encrypted in transit (TLS) and at rest with our storage providers. Our server keys stay on the server, and each account can reach only its own data and the projects its team shares with it. No system is perfectly secure, but we work to protect your information. If a breach affects your personal information, we will notify you as the law requires (in Texas, within 60 days of determining the breach occurred).</p>
+  <p>Data is encrypted in transit (TLS). Our server keys stay on the server, and our servers check every request so that each account can reach only its own data and the projects its team shares with it. No system is perfectly secure, but we work to protect your information. If a breach affects your personal information, we will notify you as the law requires (in Texas, within 60 days of determining the breach occurred).</p>
 
   <h2>7. Children</h2>
   <p>Snip AI is not directed to children under 13, and we do not knowingly collect information from them. If you believe a child under 13 has given us information, contact us and we will delete it.</p>
